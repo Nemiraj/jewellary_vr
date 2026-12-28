@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <linearGradient id="goldHaar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff2bf" />
+      <stop offset="35%" stop-color="#e3b94c" />
+      <stop offset="70%" stop-color="#a87516" />
+      <stop offset="100%" stop-color="#f3d678" />
+    </linearGradient>
+    <radialGradient id="emerald" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="45%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </radialGradient>
+    <radialGradient id="pearlHaar" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f3eee4" />
+      <stop offset="100%" stop-color="#bfb5a5" />
+    </radialGradient>
+    <radialGradient id="diamond" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#e8edf5" />
+      <stop offset="100%" stop-color="#a8b4c7" />
+    </radialGradient>
+  </defs>
+
+  <!-- Upper pearl strand -->
+  <path d="M 62 46 C 145 210, 455 210, 538 46" fill="none" stroke="url(#goldHaar)" stroke-width="5" stroke-linecap="round" />
+  <path d="M 52 54 C 140 250, 460 250, 548 54" fill="none" stroke="url(#goldHaar)" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Outer delicate pearl strand -->
+  <path d="M 44 62 C 132 296, 468 296, 556 62" fill="none" stroke="url(#goldHaar)" stroke-width="3.5" stroke-dasharray="1 13" stroke-linecap="round" />
+
+  <!-- Emerald & gold floral medallions along the main arc -->
+  <g stroke="#855a0f" stroke-width="2">
+    <circle cx="110" cy="144" r="14" fill="url(#goldHaar)" />
+    <circle cx="110" cy="144" r="7.5" fill="url(#emerald)" />
+
+    <circle cx="152" cy="192" r="15" fill="url(#goldHaar)" />
+    <circle cx="152" cy="192" r="8" fill="url(#emerald)" />
+
+    <circle cx="204" cy="228" r="16" fill="url(#goldHaar)" />
+    <circle cx="204" cy="228" r="9" fill="url(#emerald)" />
+
+    <circle cx="254" cy="252" r="17" fill="url(#goldHaar)" />
+    <circle cx="254" cy="252" r="9.5" fill="url(#emerald)" />
+
+    <circle cx="346" cy="252" r="17" fill="url(#goldHaar)" />
+    <circle cx="346" cy="252" r="9.5" fill="url(#emerald)" />
+
+    <circle cx="396" cy="228" r="16" fill="url(#goldHaar)" />
+    <circle cx="396" cy="228" r="9" fill="url(#emerald)" />
+
+    <circle cx="448" cy="192" r="15" fill="url(#goldHaar)" />
+    <circle cx="448" cy="192" r="8" fill="url(#emerald)" />
+
+    <circle cx="490" cy="144" r="14" fill="url(#goldHaar)" />
+    <circle cx="490" cy="144" r="7.5" fill="url(#emerald)" />
+  </g>
+
+  <!-- Pearl clusters between medallions -->
+  <g fill="url(#pearlHaar)" stroke="#c59c32" stroke-width="1.2">
+    <circle cx="88" cy="110" r="6" />
+    <circle cx="131" cy="168" r="6.5" />
+    <circle cx="177" cy="212" r="6.5" />
+    <circle cx="229" cy="242" r="7" />
+    <circle cx="371" cy="242" r="7" />
+    <circle cx="423" cy="212" r="6.5" />
+    <circle cx="469" cy="168" r="6.5" />
+    <circle cx="512" cy="110" r="6" />
+  </g>
+
+  <!-- Grand central Maharani pendant -->
+  <g transform="translate(300 284)">
+    <path d="M 0 -36 L 34 0 L 24 44 L 0 64 L -24 44 L -34 0 Z" fill="url(#goldHaar)" stroke="#7c520b" stroke-width="2.5" />
+    <!-- Diamond halo -->
+    <circle cx="0" cy="6" r="24" fill="none" stroke="url(#diamond)" stroke-width="5" stroke-dasharray="6 5" />
+    <!-- Central emerald cabochon -->
+    <ellipse cx="0" cy="6" rx="15" ry="20" fill="url(#emerald)" stroke="#f8e39c" stroke-width="2" />
+    <ellipse cx="-5" cy="-1" rx="4" ry="7" fill="#ffffff" opacity="0.35" />
+
+    <!-- Teardrop emerald + pearls below pendant -->
+    <line x1="0" y1="64" x2="0" y2="82" stroke="url(#goldHaar)" stroke-width="3" />
+    <path d="M 0 78 C 12 96, 13 114, 0 124 C -13 114, -12 96, 0 78 Z" fill="url(#emerald)" stroke="url(#goldHaar)" stroke-width="2.2" />
+    <circle cx="-26" cy="58" r="6.5" fill="url(#pearlHaar)" stroke="#c59c32" stroke-width="1.2" />
+    <circle cx="26" cy="58" r="6.5" fill="url(#pearlHaar)" stroke="#c59c32" stroke-width="1.2" />
+    <circle cx="0" cy="136" r="6.5" fill="url(#pearlHaar)" stroke="#c59c32" stroke-width="1.2" />
+  </g>
+</svg>

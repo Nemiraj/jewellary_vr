@@ -1,0 +1,50 @@
+[
+  {
+    "id": "aurelia-kundan-choker",
+    "name": "Royal Kundan Choker",
+    "category": "necklace",
+    "images": {
+      "main": "/assets/jewellery/necklaces/kundan-choker.svg",
+      "thumbnail": "/assets/jewellery/necklaces/kundan-choker.svg"
+    },
+    "width_mm": 140,
+    "height_mm": 74,
+    "anchor": { "x": 0.5, "y": 0.34 },
+    "necklaceDropFactor": 0.27,
+    "price": 28500,
+    "currency": "INR",
+    "productUrl": "#product/aurelia-kundan-choker"
+  },
+  {
+    "id": "aurelia-emerald-haar",
+    "name": "Maharani Emerald Haar",
+    "category": "necklace",
+    "images": {
+      "main": "/assets/jewellery/necklaces/emerald-haar.svg",
+      "thumbnail": "/assets/jewellery/necklaces/emerald-haar.svg"
+    },
+    "width_mm": 156,
+    "height_mm": 118,
+    "anchor": { "x": 0.5, "y": 0.28 },
+    "necklaceDropFactor": 0.35,
+    "price": 46900,
+    "currency": "INR",
+    "productUrl": "#product/aurelia-emerald-haar"
+  },
+  {
+    "id": "aurelia-solitaire-chain",
+    "name": "Solitaire Gold Pendant",
+    "category": "necklace",
+    "images": {
+      "main": "/assets/jewellery/necklaces/solitaire-chain.svg",
+      "thumbnail": "/assets/jewellery/necklaces/solitaire-chain.svg"
+    },
+    "width_mm": 134,
+    "height_mm": 98,
+    "anchor": { "x": 0.5, "y": 0.3 },
+    "necklaceDropFactor": 0.31,
+    "price": 19400,
+    "currency": "INR",
+    "productUrl": "#product/aurelia-solitaire-chain"
+  }
+]

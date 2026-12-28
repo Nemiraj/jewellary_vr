@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <defs>
+    <linearGradient id="goldRich" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8" />
+      <stop offset="30%" stop-color="#e5be53" />
+      <stop offset="65%" stop-color="#b9861d" />
+      <stop offset="100%" stop-color="#f5d97e" />
+    </linearGradient>
+    <linearGradient id="goldBand" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbe7a1" />
+      <stop offset="50%" stop-color="#cfa032" />
+      <stop offset="100%" stop-color="#8b6211" />
+    </linearGradient>
+    <radialGradient id="kundanStone" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f2efe6" />
+      <stop offset="100%" stop-color="#c6bea9" />
+    </radialGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#f4efe5" />
+      <stop offset="100%" stop-color="#c9bfb0" />
+    </radialGradient>
+    <radialGradient id="ruby" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ff7a90" />
+      <stop offset="55%" stop-color="#b91c3c" />
+      <stop offset="100%" stop-color="#5c0a1b" />
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle outer neck cord / chain ends -->
+  <path d="M 38 42 Q 115 110 158 128" fill="none" stroke="url(#goldRich)" stroke-width="6" stroke-linecap="round" />
+  <path d="M 562 42 Q 485 110 442 128" fill="none" stroke="url(#goldRich)" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Main curved gold choker band -->
+  <path d="M 88 76 C 175 182, 425 182, 512 76 L 526 95 C 432 214, 168 214, 74 95 Z" fill="url(#goldBand)" stroke="#7a530d" stroke-width="2" />
+  <path d="M 96 86 C 180 188, 420 188, 504 86" fill="none" stroke="#fff3c4" stroke-width="2" opacity="0.7" />
+
+  <!-- Kundan stone settings along the choker curve -->
+  <g stroke="#8a6012" stroke-width="2.2">
+    <!-- Left to right kundan panels -->
+    <ellipse cx="122" cy="116" rx="13" ry="10" transform="rotate(34 122 116)" fill="url(#kundanStone)" />
+    <ellipse cx="158" cy="142" rx="14" ry="11" transform="rotate(26 158 142)" fill="url(#kundanStone)" />
+    <ellipse cx="198" cy="162" rx="15" ry="11.5" transform="rotate(19 198 162)" fill="url(#kundanStone)" />
+    <ellipse cx="240" cy="175" rx="16" ry="12" transform="rotate(10 240 175)" fill="url(#kundanStone)" />
+    <ellipse cx="300" cy="182" rx="22" ry="16" fill="url(#kundanStone)" />
+    <ellipse cx="360" cy="175" rx="16" ry="12" transform="rotate(-10 360 175)" fill="url(#kundanStone)" />
+    <ellipse cx="402" cy="162" rx="15" ry="11.5" transform="rotate(-19 402 162)" fill="url(#kundanStone)" />
+    <ellipse cx="442" cy="142" rx="14" ry="11" transform="rotate(-26 442 142)" fill="url(#kundanStone)" />
+    <ellipse cx="478" cy="116" rx="13" ry="10" transform="rotate(-34 478 116)" fill="url(#kundanStone)" />
+  </g>
+
+  <!-- Ruby accents between panels -->
+  <g fill="url(#ruby)" stroke="#d4af37" stroke-width="1.5">
+    <circle cx="140" cy="130" r="5" />
+    <circle cx="178" cy="152" r="5.5" />
+    <circle cx="219" cy="169" r="5.5" />
+    <circle cx="268" cy="180" r="6" />
+    <circle cx="332" cy="180" r="6" />
+    <circle cx="381" cy="169" r="5.5" />
+    <circle cx="422" cy="152" r="5.5" />
+    <circle cx="460" cy="130" r="5" />
+  </g>
+
+  <!-- Central royal crest & ruby drop -->
+  <path d="M 300 202 L 322 232 L 300 264 L 278 232 Z" fill="url(#goldRich)" stroke="#7c540d" stroke-width="2" />
+  <ellipse cx="300" cy="233" rx="10" ry="14" fill="url(#ruby)" stroke="#fce7a2" stroke-width="1.5" />
+  <circle cx="300" cy="276" r="8" fill="url(#pearl)" stroke="#c7a035" stroke-width="1.5" />
+
+  <!-- Hanging pearl fringe along bottom -->
+  <g fill="url(#pearl)" stroke="#c7a035" stroke-width="1.2">
+    <circle cx="114" cy="142" r="5.5" />
+    <circle cx="136" cy="158" r="6" />
+    <circle cx="160" cy="172" r="6" />
+    <circle cx="186" cy="184" r="6.5" />
+    <circle cx="214" cy="194" r="6.5" />
+    <circle cx="242" cy="202" r="7" />
+    <circle cx="268" cy="212" r="6.5" />
+    <circle cx="332" cy="212" r="6.5" />
+    <circle cx="358" cy="202" r="7" />
+    <circle cx="386" cy="194" r="6.5" />
+    <circle cx="414" cy="184" r="6.5" />
+    <circle cx="440" cy="172" r="6" />
+    <circle cx="464" cy="158" r="6" />
+    <circle cx="486" cy="142" r="5.5" />
+  </g>
+</svg>
